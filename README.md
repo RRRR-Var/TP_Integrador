@@ -1,2 +1,3 @@
 # Trabajo Practico Integrador
-Este es el Trabajo Practico Integrador de Laboratorio de Bases de Datos hecho por Bruno Ruiz 5°2
+
+Soy Bruno Ruiz Var de 5to 2da, hice este Trabajo Practico para el profesor Gian Franco Denaro en la materia Laboratorio de Bases de Datos.
